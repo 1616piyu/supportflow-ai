@@ -4,6 +4,20 @@
 
 SupportFlow AI is a full-stack customer support prototype designed to demonstrate how AI can help automate common customer service interactions. It combines a React chat interface, FastAPI backend, Gemini-powered intent classification, a local FAQ knowledge base, and SQLite conversation history.
 
+## Application Screenshots
+
+### 1. SupportFlow AI — Main Chat Interface
+
+![SupportFlow AI Chat Interface](docs/screenshots/supportflow-chat1.png.png)
+
+The main customer support interface showing the welcome message, order tracking, return requests, detected intents, and support-topic panel.
+
+### 2. Conversation and Voice Interaction
+
+![SupportFlow AI Voice Interaction](docs/screenshots/supportflow-chat2.png.png)
+
+Demonstrates multi-message conversations, intent classification, microphone input, and browser-based speech output.
+
 ## Features
 
 - **AI Intent Classification:** Uses Google Gemini to identify customer support intents.
@@ -61,6 +75,7 @@ supportflow-ai/
 │   ├── app/
 │   │   ├── api/
 │   │   ├── conversation/
+│   │   ├── core/
 │   │   ├── models/
 │   │   ├── services/
 │   │   └── main.py
@@ -77,6 +92,10 @@ supportflow-ai/
 │
 ├── data/
 ├── docs/
+│   └── screenshots/
+│       ├── supportflow-chat1.png.webp
+│       └── supportflow-chat2.png.webp
+│
 ├── Dockerfile
 ├── compose.yaml
 ├── pyproject.toml
