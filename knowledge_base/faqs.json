@@ -1,0 +1,61 @@
+[
+    {
+        "id": "faq_001",
+        "category": "orders",
+        "question": "How can I track my order?",
+        "answer": "Customers can track their order using the tracking link provided in their order confirmation or shipping notification.",
+        "keywords": [
+            "track",
+            "tracking",
+            "order status",
+            "delivery"
+        ]
+    },
+    {
+        "id": "faq_002",
+        "category": "refunds",
+        "question": "What is the refund policy?",
+        "answer": "Refund eligibility depends on the product and the seller's applicable return policy. Customers should provide their order ID so support can review the request.",
+        "keywords": [
+            "refund",
+            "money back",
+            "return",
+            "refund policy"
+        ]
+    },
+    {
+        "id": "faq_003",
+        "category": "returns",
+        "question": "How can I return a product?",
+        "answer": "To request a return, customers should provide their order ID and the reason for the return. The support team can then review eligibility.",
+        "keywords": [
+            "return product",
+            "exchange",
+            "return request"
+        ]
+    },
+    {
+        "id": "faq_004",
+        "category": "products",
+        "question": "Where can I find product information?",
+        "answer": "Product specifications, features, and availability should be checked on the relevant product information page.",
+        "keywords": [
+            "product features",
+            "specifications",
+            "product details",
+            "availability"
+        ]
+    },
+    {
+        "id": "faq_005",
+        "category": "support",
+        "question": "How can I contact customer support?",
+        "answer": "Customers can request assistance from a human support representative when their issue requires additional help.",
+        "keywords": [
+            "customer support",
+            "human agent",
+            "contact support",
+            "representative"
+        ]
+    }
+]
